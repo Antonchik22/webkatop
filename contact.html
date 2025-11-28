@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - PremiumAuto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">PremiumAuto</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="contact.html" class="active">Контакты</a></li>
+                <li><a href="cart.html">Корзина (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact">
+        <h1>Свяжитесь с нами</h1>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Наши контакты</h2>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <h3>📞 Телефоны</h3>
+                        <p><strong>Общие вопросы:</strong> +7 (495) 123-45-67</p>
+                        <p><strong>Продажи:</strong> +7 (495) 123-45-68</p>
+                        <p><strong>Сервис:</strong> +7 (495) 123-45-69</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3>✉️ Электронная почта</h3>
+                        <p><strong>Общие вопросы:</strong> info@premiumauto.ru</p>
+                        <p><strong>Продажи:</strong> sales@premiumauto.ru</p>
+                        <p><strong>Сервис:</strong> service@premiumauto.ru</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3>📍 Адреса</h3>
+                        <p><strong>Главный офис:</strong> г. Москва, ул. Автозаводская, д. 15</p>
+                        <p><strong>Сервисный центр:</strong> г. Москва, ш. Энтузиастов, д. 12</p>
+                        <p><strong>Доп. офис:</strong> г. Москва, Ленинградский пр-т, д. 80</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h3>🕒 Время работы</h3>
+                        <p><strong>Пн-Пт:</strong> 9:00-21:00</p>
+                        <p><strong>Сб-Вс:</strong> 10:00-20:00</p>
+                        <p><strong>Сервисный центр:</strong> 8:00-22:00 (ежедневно)</p>
+                    </div>
+                </div>
+                
+                <h2>Форма обратной связи</h2>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Ваш email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Ваш телефон">
+                    </div>
+                    <div class="form-group">
+                        <select>
+                            <option value="">Выберите отдел</option>
+                            <option value="sales">Отдел продаж</option>
+                            <option value="service">Сервисный центр</option>
+                            <option value="general">Общие вопросы</option>
+                            <option value="parts">Запчасти</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Ваше сообщение" rows="5" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" required>
+                            Я согласен с политикой конфиденциальности
+                        </label>
+                    </div>
+                    <button type="submit" class="btn">Отправить сообщение</button>
+                </form>
+            </div>
+            
+            <div class="map-section">
+                <h2>Мы на карте</h2>
+                <div class="map-container">
+                    <!-- Заглушка для карты -->
+                    <div class="map-placeholder">
+                        <div class="map-overlay">
+                            <h3>Наши филиалы в Москве</h3>
+                            <div class="map-locations">
+                                <div class="location-pin" style="top: 30%; left: 40%;">
+                                    <div class="pin">📍</div>
+                                    <div class="location-info">Главный офис</div>
+                                </div>
+                                <div class="location-pin" style="top: 60%; left: 60%;">
+                                    <div class="pin">📍</div>
+                                    <div class="location-info">Сервисный центр</div>
+                                </div>
+                                <div class="location-pin" style="top: 45%; left: 75%;">
+                                    <div class="pin">📍</div>
+                                    <div class="location-info">Доп. офис</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="transport-info">
+                    <h3>Как добраться</h3>
+                    <div class="transport-options">
+                        <div class="transport-item">
+                            <h4>🚇 Метро</h4>
+                            <p>Станция "Автозаводская" (5 минут пешком)</p>
+                        </div>
+                        <div class="transport-item">
+                            <h4>🚌 Автобус</h4>
+                            <p>Остановка "Автозаводская ул.": № 123, 456</p>
+                        </div>
+                        <div class="transport-item">
+                            <h4>🚗 Автомобиль</h4>
+                            <p>Бесплатная парковка для клиентов</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Дополнительный раздел с часто задаваемыми вопросами -->
+        <div class="faq-section">
+            <h2>Часто задаваемые вопросы</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <h3>❓ Какой график работы сервисного центра?</h3>
+                    <p>Наш сервисный центр работает ежедневно с 8:00 до 22:00, включая выходные и праздничные дни.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>❓ Предоставляете ли вы тест-драйв?</h3>
+                    <p>Да, мы предоставляем тест-драйв всех автомобилей из нашего каталога. Запись по телефону отдела продаж.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>❓ Есть ли рассрочка или кредит?</h3>
+                    <p>Мы сотрудничаем с ведущими банками и предлагаем выгодные условия кредитования и рассрочки.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>❓ Проводите ли вы гарантийное обслуживание?</h3>
+                    <p>Да, все наши автомобили имеют официальную гарантию, которую мы обслуживаем в нашем сервисном центре.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 PremiumAuto. Все права защищены.</p>
+    </footer>
+    <style>
+   
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 2rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #3498db;
+}
+
+
+section {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+.contact h1 {
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #2c3e50;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+.contact-details {
+    margin-bottom: 2rem;
+}
+
+.contact-item {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+}
+
+.contact-item h3 {
+    margin-bottom: 0.5rem;
+    color: #2c3e50;
+}
+
+.contact-item p {
+    margin-bottom: 0.3rem;
+    font-size: 0.95rem;
+}
+
+.contact-info form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.contact-info input, 
+.contact-info textarea,
+.contact-info select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.contact-info textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-info label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.contact-info input[type="checkbox"] {
+    width: auto;
+}
+
+.btn {
+    display: inline-block;
+    background: #3498db;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+    font-size: 1rem;
+}
+
+.btn:hover {
+    background: #2980b9;
+}
+
+.map-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.map-container {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.map-placeholder {
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.map-overlay {
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.map-overlay h3 {
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+}
+
+.map-locations {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.location-pin {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.pin {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.location-info {
+    background: rgba(255,255,255,0.9);
+    color: #333;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+.transport-info {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.transport-info h3 {
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+.transport-options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.transport-item {
+    text-align: center;
+    padding: 1rem;
+}
+
+.transport-item h4 {
+    margin-bottom: 0.5rem;
+    color: #3498db;
+}
+
+.faq-section {
+    background: #f8f9fa;
+    padding: 3rem 2rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+}
+
+.faq-section h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #2c3e50;
+}
+
+.faq-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.faq-item {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.faq-item h3 {
+    margin-bottom: 1rem;
+    color: #2c3e50;
+    font-size: 1rem;
+}
+
+footer {
+    background: #34495e;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 4rem;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+    }
+    
+    .nav-links li {
+        margin: 0.5rem 0;
+    }
+    
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .transport-options {
+        grid-template-columns: 1fr;
+    }
+    
+    .faq-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .map-placeholder {
+        height: 300px;
+    }
+}
+    </style>
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-firestore-compat.js"></script>
+
+<!-- Font Awesome -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+
+<!-- Ваши скрипты -->
+<script src="script.js"></script>
+<script src="auto.js"></script>
+</body>
+</html>

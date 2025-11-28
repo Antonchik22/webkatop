@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог - PremiumAuto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">PremiumAuto</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html" class="active">Каталог</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+                <li><a href="cart.html">Корзина (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="catalog">
+        <h1>Каталог автомобилей</h1>
+        <div class="filter">
+            <button class="filter-btn active">Все</button>
+            <button class="filter-btn">Новые</button>
+            <button class="filter-btn">С пробегом</button>
+            <button class="filter-btn">Премиум</button>
+            <button class="filter-btn">Эконом</button>
+        </div>
+
+        <div class="cars-grid">
+            <!-- Автомобиль 1 -->
+            <div class="car-card" data-category="новые премиум">
+                <img src="images/bmw-x5.png" alt="BMW X5">
+                <div class="car-info">
+                    <h3>BMW X5 2023</h3>
+                    <p>3.0i, бензин, автомат, полный привод</p>
+                    <p class="price">8 500 000 ₽</p>
+                    <button class="btn add-to-cart" data-id="1" data-name="BMW X5 2023" data-price="8500000">В корзину</button>
+                </div>
+            </div>
+
+            <!-- Автомобиль 2 -->
+            <div class="car-card" data-category="новые">
+                <img src="images/toyota-camry.png" alt="Toyota Camry">
+                <div class="car-info">
+                    <h3>Toyota Camry 2023</h3>
+                    <p>2.5i, бензин, автомат, передний привод</p>
+                    <p class="price">3 200 000 ₽</p>
+                    <button class="btn add-to-cart" data-id="2" data-name="Toyota Camry 2023" data-price="3200000">В корзину</button>
+                </div>
+            </div>
+
+            <!-- Автомобиль 3 -->
+            <div class="car-card" data-category="пробег премиум">
+                <img src="images/mercedes-gle.png" alt="Mercedes GLC">
+                <div class="car-info">
+                    <h3>Mercedes GLC 2021</h3>
+                    <p>2.0d, дизель, автомат, полный привод</p>
+                    <p class="price">5 700 000 ₽</p>
+                    <button class="btn add-to-cart" data-id="3" data-name="Mercedes GLC 2021" data-price="5700000">В корзину</button>
+                </div>
+            </div>
+
+            <!-- Автомобиль 4 -->
+            <div class="car-card" data-category="новые премиум">
+                <img src="images/audi-q7.png" alt="Audi Q7">
+                <div class="car-info">
+                    <h3>Audi Q7 2023</h3>
+                    <p>3.0 TFSI, бензин, автомат, полный привод</p>
+                    <p class="price">9 200 000 ₽</p>
+                    <button class="btn add-to-cart" data-id="4" data-name="Audi Q7 2023" data-price="9200000">В корзину</button>
+                </div>
+            </div>
+
+            <!-- Автомобиль 5 -->
+            <div class="car-card" data-category="эконом">
+                <img src="images/kia-rio.png" alt="Kia Rio">
+                <div class="car-info">
+                    <h3>Kia Rio 2023</h3>
+                    <p>1.6i, бензин, механика, передний привод</p>
+                    <p class="price">1 800 000 ₽</p>
+                    <button class="btn add-to-cart" data-id="5" data-name="Kia Rio 2023" data-price="1800000">В корзину</button>
+                </div>
+            </div>
+
+            <!-- Автомобиль 6 -->
+            <div class="car-card" data-category="пробег">
+                <img src="images/hyundai-creta.png" alt="Hyundai Creta">
+                <div class="car-info">
+                    <h3>Hyundai Creta 2020</h3>
+                    <p>2.0i, бензин, автомат, передний привод</p>
+                    <p class="price">1 950 000 ₽</p>
+                    <button class="btn add-to-cart" data-id="6" data-name="Hyundai Creta 2020" data-price="1950000">В корзину</button>
+                </div>
+            </div>
+
+            <!-- Автомобиль 7 -->
+            <div class="car-card" data-category="новые премиум">
+                <img src="images/porsche-cayenne.png" alt="Porsche Cayenne">
+                <div class="car-info">
+                    <h3>Porsche Cayenne 2023</h3>
+                    <p>3.0i, бензин, автомат, полный привод</p>
+                    <p class="price">12 500 000 ₽</p>
+                    <button class="btn add-to-cart" data-id="7" data-name="Porsche Cayenne 2023" data-price="12500000">В корзину</button>
+                </div>
+            </div>
+
+            <!-- Автомобиль 8 -->
+            <div class="car-card" data-category="пробег эконом">
+                <img src="images/vw-tiguan.png" alt="Volkswagen Polo">
+                <div class="car-info">
+                    <h3>Volkswagen Polo 2019</h3>
+                    <p>1.6i, бензин, автомат, передний привод</p>
+                    <p class="price">1 300 000 ₽</p>
+                    <button class="btn add-to-cart" data-id="8" data-name="Volkswagen Polo 2019" data-price="1300000">В корзину</button>
+                </div>
+            </div>
+
+            <!-- Автомобиль 9 -->
+            <div class="car-card" data-category="новые">
+                <img src="images/mazda-cx5.png" alt="Mazda CX-5">
+                <div class="car-info">
+                    <h3>Mazda CX-5 2023</h3>
+                    <p>2.5i, бензин, автомат, полный привод</p>
+                    <p class="price">3 800 000 ₽</p>
+                    <button class="btn add-to-cart" data-id="9" data-name="Mazda CX-5 2023" data-price="3800000">В корзину</button>
+                </div>
+            </div>
+
+            <!-- Автомобиль 10 -->
+            <div class="car-card" data-category="пробег премиум">
+                <img src="images/lexus-rx.png" alt="Lexus RX">
+                <div class="car-info">
+                    <h3>Lexus RX 2020</h3>
+                    <p>3.5i, бензин, автомат, полный привод</p>
+                    <p class="price">6 300 000 ₽</p>
+                    <button class="btn add-to-cart" data-id="10" data-name="Lexus RX 2020" data-price="6300000">В корзину</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 PremiumAuto. Все права защищены.</p>
+    </footer>
+    <style>
+             
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 2rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #3498db;
+}
+
+
+section {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                url('https://via.placeholder.com/1200x600/2c3e50/ffffff?text=Premium+Auto');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 8rem 2rem;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+
+.btn {
+    display: inline-block;
+    background: #3498db;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #2980b9;
+}
+
+
+.features {
+    text-align: center;
+    margin: 4rem auto;
+}
+
+.features h2 {
+    margin-bottom: 3rem;
+}
+
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.feature {
+    padding: 2rem;
+    background: #f8f9fa;
+    border-radius: 5px;
+}
+
+
+.filter {
+    margin: 2rem 0;
+    text-align: center;
+}
+
+.filter-btn {
+    margin: 0 0.5rem;
+    padding: 0.5rem 1rem;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.filter-btn.active {
+    background: #3498db;
+    color: white;
+}
+
+.cars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.car-card {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+}
+
+.car-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.car-info {
+    padding: 1rem;
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #27ae60;
+    margin: 0.5rem 0;
+}
+
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.about-content img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.contact-info form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-info input, 
+.contact-info textarea {
+    margin-bottom: 1rem;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #ddd;
+}
+
+.remove-item {
+    color: #e74c3c;
+    cursor: pointer;
+}
+
+.cart-total {
+    text-align: right;
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 2px solid #ddd;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 2rem;
+    color: #7f8c8d;
+}
+
+
+footer {
+    background: #34495e;
+    color: white;
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 4rem;
+}
+
+
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+    }
+    
+    .nav-links li {
+        margin: 0.5rem 0;
+    }
+    
+    .about-content,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+}
+    </style>
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.10/firebase-firestore-compat.js"></script>
+
+<!-- Font Awesome -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+
+<!-- Ваши скрипты -->
+<script src="script.js"></script>
+<script src="auto.js"></script>
+</body>
+</html>
